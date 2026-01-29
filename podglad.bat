@@ -1,0 +1,6 @@
+@echo off
+echo Uruchamianie serwera podgladu strony LaserCity...
+echo Otwieranie http://localhost:3000 w przegladarce...
+start http://localhost:3000
+"C:\Program Files\nodejs\node.exe" server.js
+pause

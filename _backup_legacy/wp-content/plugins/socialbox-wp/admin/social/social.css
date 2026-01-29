@@ -1,0 +1,54 @@
+.redux-container .redux-list .select2-container {
+	margin-bottom:10px;
+	width:100%;
+}
+
+.redux-container .redux-accordion-group {
+	padding:5px 0px;
+}
+
+.redux-container .redux-accordion-group h3 {
+	border:1px solid #dfdfdf;
+	cursor:move;
+	font-weight:bold;
+	padding:0 10px 0 30px;
+	height:40px;
+	line-height:40px!important;
+	background-color:#f1f1f1;
+	overflow:hidden;
+	border-radius:5px;
+	text-align:left;
+	margin-bottom:0px;
+}
+
+.redux-container .redux-accordion-group li {
+	clear:both;
+	margin-bottom:10px;
+}
+
+.redux-container .redux-accordion-group li.social-hidden {
+	display:none;
+}
+
+.redux-container .redux-accordion-group li > label {
+	display:inline-block;
+	width:80px;
+	margin-right:10px;
+	font-weight:600;
+}
+
+.redux-container .redux-accordion-group li > input {
+	display:inline-block;
+}
+
+.redux-container .redux-accordion-group li > select.font-awesome-icons > option:first-child {
+	color:#999;
+}
+
+.redux-container .redux-remove {
+	float:right;
+}
+
+.redux-container .redux_social_add_remove {
+	margin-bottom:10px;
+}
